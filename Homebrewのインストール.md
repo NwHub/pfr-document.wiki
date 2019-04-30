@@ -6,7 +6,7 @@ $ brew -v
 $ brew update
 ```
 * Xcodeをインストール  
-App storeから[Xcode](https://geo.itunes.apple.com/jp/app/xcode/id497799835?mt=12)をインストール
+~~App storeから[Xcode](https://geo.itunes.apple.com/jp/app/xcode/id497799835?mt=12)をインストール~~（不要かも）
 
 * コマンドライン・デベロッパーツールをインストール(ポップアップが出るのでインストール)
 ```
